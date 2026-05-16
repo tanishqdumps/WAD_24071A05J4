@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sports Club Membership</title>
+    <style>
+        body { font-family: Arial, sans-serif; display: flex; justify-content: center; margin-top: 80px; }
+        .form-box { background: #f4f4f4; padding: 30px; border-radius: 10px; width: 350px; box-shadow: 0 2px 8px rgba(0,0,0,0.2); }
+        h2 { text-align: center; color: #333; }
+        label { font-weight: bold; }
+        select, input, button { width: 100%; padding: 10px; margin: 10px 0; border-radius: 5px; border: 1px solid #ccc; box-sizing: border-box; }
+        button { background: #007bff; color: white; border: none; cursor: pointer; font-size: 16px; }
+        button:hover { background: #0056b3; }
+    </style>
+</head>
+<body>
+    <div class="form-box">
+        <h2>Membership Fee Calculator</h2>
+        <form action="MembershipServlet" method="post">
+            <label>Full Name:</label>
+            <input type="text" name="name" placeholder="Enter your name" required />
+
+            <label>Select Plan:</label>
+            <select name="plan" required>
+                <option value="">-- Choose a Plan --</option>
+                <option value="Basic">Basic - $50/month</option>
+                <option value="Standard">Standard - $100/month</option>
+                <option value="Premium">Premium - $200/month</option>
+            </select>
+
+            <label>Duration (months):</label>
+            <input type="number" name="months" min="1" max="24" placeholder="Enter months" required />
+
+            <button type="submit">Calculate Fee</button>
+        </form>
+    </div>
+    <footer style="text-align:center; padding:16px; background:#1a1a2e; color:#eee; font-size:13px; margin-top:30px;">&copy; 2024 24071A05J4. All rights reserved.</footer>
+</body>
+</html>
